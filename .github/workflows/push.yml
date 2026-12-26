@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python3 test_local.py
-      - uses: ml-arena/mlarena-action@v1
+      - uses: ml-arena/mlarena-action@v2
         with:
           command: challenge-push
           challenge: your-challenge-id   # the number in ml-arena.com/studio/challenges/<id>
